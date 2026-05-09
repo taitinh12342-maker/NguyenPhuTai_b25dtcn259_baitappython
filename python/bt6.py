@@ -1,0 +1,5 @@
+input_str = input("Nhập một số thập phân: ")
+float_num = float(input_str)
+rounded_num = round(float_num, 1)
+result = int(rounded_num)
+print(f"Số sau khi làm tròn và chuyển thành số nguyên: {result}")
